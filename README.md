@@ -2,6 +2,11 @@
 
 [![build](https://github.com/hivle/chess-cpp/actions/workflows/build.yml/badge.svg)](https://github.com/hivle/chess-cpp/actions/workflows/build.yml)
 
+> **This project has moved to [hivle/chess](https://github.com/hivle/chess).**
+> The C++ engine from this repo is now the backend of that pygame chess game, in its
+> [`engine/`](https://github.com/hivle/chess/tree/main/engine) folder, with its full history.
+> New work happens there; this repo is kept as it was, for reference.
+
 A chess game written in C++ with a terminal CLI and a graphical interface (a native window on Windows, X11 on Linux).
 
 ## Dependencies
